@@ -1,0 +1,124 @@
+/* ===== Global Page Styling ===== */
+.auth-page {
+  min-height: 100vh;
+  background: #ffffff; /* Clean white background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+}
+
+/* ===== Card ===== */
+.auth-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease-in-out;
+}
+
+.auth-card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Titles ===== */
+.form-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.form-subtitle {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* ===== Inputs ===== */
+.form-control {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  border-color: #6366f1;
+  outline: none;
+  box-shadow: 0 0 6px rgba(99, 102, 241, 0.2);
+}
+
+/* ===== Buttons ===== */
+.auth-btn {
+  width: 100%;
+  background-color: #6366f1; /* Indigo accent */
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 12px;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background-color: #4f46e5;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.4);
+}
+
+/* ===== Options ===== */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.forgot-link {
+  color: #6366f1;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== Switch Text ===== */
+.switch-text {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.switch-text a {
+  color: #6366f1;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.switch-text a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Mobile Friendly ===== */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px;
+  }
+
+  .form-title {
+    font-size: 1.5rem;
+  }
+}

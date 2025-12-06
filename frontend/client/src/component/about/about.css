@@ -1,0 +1,25 @@
+.about {
+  width: 100%;
+  min-height: 100vh; /* Full height of the viewport */
+  display: flex;
+  justify-content: center; /* Horizontal center */
+  align-items: flex-start; /* Start vertically, but not at the extreme top */
+  padding-top: 120px; /* Push the text downward */
+  text-align: center;
+  background-color: #f8f9fa; /* Light grey background */
+}
+
+.about h1 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.about p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+}
